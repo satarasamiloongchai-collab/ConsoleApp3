@@ -1,0 +1,15 @@
+D:\Leen_\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\ConsoleApp3.exe
+D:\Leen_\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\ConsoleApp3.deps.json
+D:\Leen_\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\ConsoleApp3.runtimeconfig.json
+D:\Leen_\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\ConsoleApp3.dll
+D:\Leen_\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\ConsoleApp3.pdb
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.AssemblyInfoInputs.cache
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.AssemblyInfo.cs
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.csproj.CoreCompileInputs.cache
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.sourcelink.json
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.dll
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\refint\ConsoleApp3.dll
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.pdb
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ConsoleApp3.genruntimeconfig.cache
+D:\Leen_\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ref\ConsoleApp3.dll
